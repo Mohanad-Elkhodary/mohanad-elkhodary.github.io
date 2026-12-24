@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#10141b">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mohanad Elkhodary portfolio</title>
 <meta name="description" content="Mohanad Elkhodary builds WhatsApp bots, AI agents and n8n automations. AI Engineering student at Mansoura University and Director of AI at Connectors Team MU, open to freelance projects.">
@@ -13,9 +15,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 16h32' stroke='%230a52e6' stroke-width='8'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23fff' stroke='%230d1014' stroke-width='5'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap">
 <style>
-/* Wayfinding map: white ground, four route colours, black type. Colour always means a route. */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#10141b);--ink:light-dark(#0d1014,#f3f5f8);--soft:light-dark(#525a66,#aab3c0);--rule:light-dark(#d9dde3,#2d3542);--panel:light-dark(#f1f3f6,#1a202a);--red:light-dark(#d9231c,#ff5a50);--blue:light-dark(#0a52e6,#5b93ff);--amber:light-dark(#f5a800,#ffbf2e);--green:light-dark(#008a4e,#2fc787)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Wayfinding map at night: dark ground, four route colours, light type. Colour always means a route. */
+:root{color-scheme:dark;--bg:#10141b;--ink:#f3f5f8;--soft:#aab3c0;--rule:#2d3542;--panel:#1a202a;--red:#ff5a50;--blue:#5b93ff;--amber:#ffbf2e;--green:#2fc787}
 *,*::before,*::after{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
@@ -60,7 +61,7 @@ nav b{font-weight:900;margin-right:auto;font-size:19px}nav a{text-decoration:non
 .chat header{display:flex;justify-content:space-between;gap:10px;font-weight:800;padding-bottom:10px;border-bottom:2px solid var(--rule)}
 .chat header span{font-weight:400;color:var(--soft)}
 .msg{max-width:88%;padding:10px 13px 7px;border-radius:12px;font-size:16px;line-height:1.42}
-.me{align-self:flex-end;background:var(--blue);color:light-dark(#fff,#08101f);border-bottom-right-radius:3px}
+.me{align-self:flex-end;background:var(--blue);color:#08101f;border-bottom-right-radius:3px}
 .bot{align-self:flex-start;background:var(--panel);border-bottom-left-radius:3px}
 .why{margin-top:auto;font-size:15px;line-height:1.42;color:var(--soft);padding-top:8px}
 </style>
@@ -98,14 +99,14 @@ nav b{font-weight:900;margin-right:auto;font-size:19px}nav a{text-decoration:non
 a.shot:hover span{text-decoration:underline;text-decoration-thickness:2px}.shot span{display:block;margin-top:12px}
 @media(min-width:900px){.media{align-items:center}.media .line{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:10px}
 .media .line li{padding:38px 24px 0 0}.media .line li::before{left:12px;right:-12px;top:8px;bottom:auto;width:auto;height:8px}.media .line li:last-child::before{display:none}.media .line li::after{top:0}}
-.ads{background:var(--red);color:light-dark(#fff,#1d0503);margin-inline:calc(-1*max(16px,(100vw - 1200px)/2,4vw));padding:clamp(36px,5vw,68px) max(16px,calc((100vw - 1200px)/2),4vw)}
+.ads{background:#a11b13;color:#fff;margin-inline:calc(-1*max(16px,(100vw - 1200px)/2,4vw));padding:clamp(36px,5vw,68px) max(16px,calc((100vw - 1200px)/2),4vw)}
 .ads>div:first-child{display:grid;gap:20px 56px}
 .ads h3{font-size:clamp(30px,4.2vw,46px)}
 @media(min-width:900px){.ads>div:first-child{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
 .ads p+p{margin-top:12px}
 .rule{margin-top:clamp(28px,4vw,44px)}
 .zones{display:flex;margin-top:14px;gap:4px}
-.zones div{background:light-dark(#fff,#1d0503);color:light-dark(#0d1014,#fff);padding:16px 16px 12px;line-height:1.35}
+.zones div{background:var(--bg);color:var(--ink);padding:16px 16px 12px;line-height:1.35}
 .zones b{display:block;font-size:clamp(19px,2.6vw,27px);font-weight:900}
 .zones span{font-size:15px}
 @media(max-width:640px){.zones{flex-direction:column}.zones div{width:100%!important}}
@@ -135,7 +136,7 @@ a.shot:hover span{text-decoration:underline;text-decoration-thickness:2px}.shot 
 .list li{padding:18px 0 16px;border-top:2px solid var(--rule)}
 .list b{font-weight:800;font-size:18px;display:block}
 .big{font-size:clamp(46px,7vw,84px);font-weight:900;line-height:1;letter-spacing:-.03em}
-#won{background:var(--amber);color:#0d1014}
+#won{background:var(--panel)}#won .big{color:var(--amber)}
 #won ul{display:grid;gap:36px 56px;margin-top:clamp(24px,3vw,40px)}
 @media(min-width:760px){#won ul{grid-template-columns:1fr 1fr}}
 #won .big{display:block;margin-bottom:10px}
@@ -183,11 +184,11 @@ a.shot:hover span{text-decoration:underline;text-decoration-thickness:2px}.shot 
 </main>
 
 <style>
-#contact{background:var(--blue);color:light-dark(#fff,#08101f)}
+#contact{background:#0b3fb8;color:#fff}
 #contact h2{font-size:clamp(36px,6vw,66px);max-width:16ch}
 #contact p{font-size:19px;margin:18px 0 28px}
 #contact .btn{border-color:currentColor;color:inherit}
-#contact .btn.main{background:light-dark(#fff,#08101f);color:light-dark(#0a3fb5,#fff);border-color:transparent}
+#contact .btn.main{background:#fff;color:#0b3fb8;border-color:transparent}
 #contact .mail{display:block;font-weight:800;font-size:clamp(19px,3.6vw,34px);overflow-wrap:anywhere;margin-bottom:22px}
 #contact :focus-visible{outline-color:currentColor}
 footer{margin-top:clamp(40px,6vw,72px);font-size:15px}
